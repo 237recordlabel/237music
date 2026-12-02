@@ -1,0 +1,22 @@
+{
+  "name": "records237",
+  "private": true,
+  "description": "237 Records website, shop and admin (Vercel or Cloudflare Pages + Supabase)",
+  "scripts": {
+    "dev": "wrangler pages dev public --port 8788",
+    "deploy": "wrangler pages deploy",
+    "data": "node scripts/build-data.mjs",
+    "db:start": "supabase start",
+    "db:reset": "supabase db reset",
+    "dev:vercel": "node scripts/dev-server.mjs",
+    "deploy:vercel": "vercel deploy --prod"
+  },
+  "devDependencies": {
+    "supabase": "2.122.1",
+    "wrangler": "3.114.17"
+  },
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  }
+}

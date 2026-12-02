@@ -1,0 +1,10 @@
+# Cloudflare Pages project: the website (public/) and its server functions (functions/).
+name = "records237"
+pages_build_output_dir = "public"
+compatibility_date = "2025-07-01"
+
+# Public values only. Secrets (SUPABASE_SECRET_KEY, FLW_SECRET_KEY, FLW_WEBHOOK_HASH) are added
+# with `npx wrangler pages secret put NAME` or in the Cloudflare dashboard - see README.
+[vars]
+SUPABASE_URL = ""
+SUPABASE_PUBLISHABLE_KEY = ""

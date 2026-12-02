@@ -1,0 +1,7 @@
+.netlify/
+node_modules/
+.dev.vars
+.wrangler/
+supabase/.temp/
+supabase/.branches/
+dist/
